@@ -7,3 +7,9 @@ This is intended for use on Macbooks only and I am not responsible for any illeg
 _From,_
 
 _brady_
+this is the finished application that you should get when launched and configured correctly:
+
+![216431B9-9EF9-4ABB-AFBC-637979D4ABF1](https://github.com/user-attachments/assets/299d79b1-fa
+![D2B18549-8DB6-4FFC-ABEA-0A83BA5DDCEC_1_102_o](https://github.com/user-attachments/assets/da227a79-9712-41f3-91d3-2e4435e26ee1)
+37-47b1-9f9b-46ca92609b54)
+
