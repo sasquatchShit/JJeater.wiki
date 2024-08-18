@@ -11,6 +11,6 @@ _brady_
 this is the finished application that you should get when launched and configured correctly:
 
 
-![D2B18549-8DB6-4FFC-ABEA-0A83BA5DDCEC_1_102_o](https://github.com/user-attachments/assets/0064b4db-0e93-40fb-a7b5-59a74006a00a)
 
 
+![uuid=216431B9-9EF9-4ABB-AFBC-637979D4ABF1 library=1 type=1 mode=1 loc=true cap=true](https://github.com/user-attachments/assets/b2452bfe-20b7-4662-8e5b-a310bb8f7e5c)
